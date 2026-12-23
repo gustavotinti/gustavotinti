@@ -20,7 +20,7 @@ I build products end to end and own them in production: Flutter on the client, T
 
 #### What I focus on
 
-| | |
+| Area | In practice |
 |---|---|
 | **AI in production, measured** | RAG and agents with eval sets, verified citations, refusal guardrails, cost and latency per run |
 | **Money that has to be right** | Payment webhooks that survive retries and replays, double-entry ledgers in integer cents, reconciliation |
